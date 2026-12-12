@@ -7,7 +7,11 @@
 <p align="center">맥북의 밝기 키가 마우스 커서가 있는 화면을 조절하게 하는 메뉴 막대 앱</p>
 
 <p align="center">
-  <a href="https://github.com/G1G1M/pointlight/releases/latest/download/Pointlight.dmg"><b>Pointlight.dmg 받기</b></a>
+  <a href="https://github.com/G1G1M/pointlight/releases/latest/download/Pointlight.dmg"><img src="images/download.png" width="420" alt="Pointlight 다운로드 (무료, macOS 26 이상)"></a>
+</p>
+
+<p align="center">
+  <a href="https://g1g1m.github.io/pointlight/">웹사이트에서 직접 해 보기</a>
 </p>
 
 <p align="center">
