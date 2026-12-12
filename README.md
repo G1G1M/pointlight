@@ -11,10 +11,6 @@
 </p>
 
 <p align="center">
-  <a href="https://g1g1m.github.io/pointlight/">웹사이트에서 직접 해 보기</a>
-</p>
-
-<p align="center">
   <img src="images/sun-indicator.png" width="640" alt="외장 모니터 위쪽에 뜬 해 모양 밝기 표시">
 </p>
 
