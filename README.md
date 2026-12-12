@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="images/sun-indicator.png" width="640" alt="외장 모니터 위쪽에 뜬 해 모양 밝기 표시">
+  <img src="images/demo.gif" width="760" alt="커서가 맥북에 있으면 맥북만, 외장 모니터에 있으면 그 모니터만 어두워졌다 밝아지는 모습">
 </p>
 
 ## 하는 일
