@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="images/indicator.png" width="640" alt="외장 모니터 위쪽에 뜬 해 모양 밝기 표시">
+  <img src="images/sun-indicator.png" width="640" alt="외장 모니터 위쪽에 뜬 해 모양 밝기 표시">
 </p>
 
 ## 하는 일
